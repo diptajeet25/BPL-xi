@@ -1,0 +1,122 @@
+[
+  {
+    "player_image": "https://i.ibb.co.com/7t8B7H2d/images.jpg",
+    "player_name": "Tamim Iqbal",
+    "player_country": "Bangladesh",
+    "playing_role": "Batsman",
+    "rating": 8.7,
+    "bating_style": "Left-handed",
+    "bowling_style": "N/A",
+    "price": "475,000"
+  },
+  {
+    "player_image": "https://i.ibb.co.com/j1K0Dt1/desktop-wallpaper-list-of-most-liked-facebook-pages-in-bangladesh-shakib-al-hasan.jpg",
+    "player_name": "Shakib Al Hasan",
+    "player_country": "Bangladesh",
+    "playing_role": "All-rounder",
+    "rating": 9.4,
+    "bating_style": "Left-handed",
+    "bowling_style": "Slow left-arm orthodox",
+    "price": "520,000"
+  },
+  {
+    "player_image": "https://cdn.shopify.com/s/files/1/0278/4565/6649/files/WhatsApp_Image_2024-01-25_at_07.52.01.webp?v=1706149911",
+    "player_name": "Chris Gayle",
+    "player_country": "West Indies",
+    "playing_role": "Batsman",
+    "rating": 9.1,
+    "bating_style": "Left-handed",
+    "bowling_style": "Right-arm off-break",
+    "price": "490,000"
+  },
+  {
+    "player_image": "https://onecricketnews.akamaized.net/parth-editor/oc-dashboard/news-images-prod/1747561012834_Mustafizur_Rahman.jpg?type=hq",
+    "player_name": "Mustafizur Rahman",
+    "player_country": "Bangladesh",
+    "playing_role": "Bowler",
+    "rating": 8.9,
+    "bating_style": "Left-handed",
+    "bowling_style": "Left-arm medium-fast",
+    "price": "410,000"
+  },
+  {
+    "player_image": "https://cf-images.ap-southeast-2.prod.boltdns.net/v1/static/807051129001/a61a5bc1-ccc2-45d4-bf1c-d9093aaffe31/dd868e39-626d-40c5-ab1e-5b82ef4a9adc/3029x1704/match/image.jpg",
+    "player_name": "Andre Russell",
+    "player_country": "West Indies",
+    "playing_role": "All-rounder",
+    "rating": 9.0,
+    "bating_style": "Right-handed",
+    "bowling_style": "Right-arm fast-medium",
+    "price": "550,000"
+  },
+  {
+    "player_image": "https://p.imgci.com/db/PICTURES/CMS/223900/223989.6.jpg",
+    "player_name": "Mashrafe Mortaza",
+    "player_country": "Bangladesh",
+    "playing_role": "Bowler",
+    "rating": 8.1,
+    "bating_style": "Right-handed",
+    "bowling_style": "Right-arm medium-fast",
+    "price": "350,000"
+  },
+  {
+    "player_image": "https://www.tbsnews.net/sites/default/files/styles/big_2/public/images/2022/04/20/images_-_2022-04-20t232914.686.jpeg",
+    "player_name": "Kieron Pollard",
+    "player_country": "West Indies",
+    "playing_role": "All-rounder",
+    "rating": 8.6,
+    "bating_style": "Right-handed",
+    "bowling_style": "Right-arm medium-fast",
+    "price": "460,000"
+  },
+  {
+    "player_image": "https://www.bssnews.net/assets/news_photos/2022/03/04/image-48342-1646396593.jpg",
+    "player_name": "Mushfiqur Rahim",
+    "player_country": "Bangladesh",
+    "playing_role": "Wicketkeeper",
+    "rating": 8.8,
+    "bating_style": "Right-handed",
+    "bowling_style": "N/A",
+    "price": "430,000"
+  },
+  {
+    "player_image": "https://onecricketnews.akamaized.net/parth-editor/oc-dashboard/news-images-prod/1747732756745_rashid%20khan%20(2).jpg",
+    "player_name": "Rashid Khan",
+    "player_country": "Afghanistan",
+    "playing_role": "All-rounder",
+    "rating": 9.6,
+    "bating_style": "Right-handed",
+    "bowling_style": "Right-arm leg-break",
+    "price": "600,000"
+  },
+  {
+    "player_image": "https://media.sportstiger.com/media/taskin-ahmed-to-become-sole-bangladesh-cricketer-to-get-a-central-contract-1741184265918-large.webp",
+    "player_name": "Taskin Ahmed",
+    "player_country": "Bangladesh",
+    "playing_role": "Bowler",
+    "rating": 8.5,
+    "bating_style": "Left-handed",
+    "bowling_style": "Right-arm fast",
+    "price": "380,000"
+  },
+  {
+    "player_image": "https://images.news18.com/ibnlive/uploads/2025/07/Mahedi-Hasan-ap-2025-07-22051684cff1b0e1ac3ab0d6db8dd7e6-4x3.jpg",
+    "player_name": "Mahedi Hasan",
+    "player_country": "Bangladesh",
+    "playing_role": "All-rounder",
+    "rating": 8.3,
+    "bating_style": "Right-handed",
+    "bowling_style": "Right-arm off-break",
+    "price": "310,000"
+  },
+  {
+    "player_image": "https://b.bssnews.net/assets/news_photos/2025/09/09/image-310203-1757426826.jpg",
+    "player_name": "Litton Das",
+    "player_country": "Bangladesh",
+    "playing_role": "Wicketkeeper",
+    "rating": 8.4,
+    "bating_style": "Right-handed",
+    "bowling_style": "N/A",
+    "price": "390,000"
+  }
+]
